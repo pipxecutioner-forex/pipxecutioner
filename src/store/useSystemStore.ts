@@ -23,7 +23,7 @@ export interface PortfolioSnapshot {
   ai_confidence: number;
   risk_score: number;
   market_bias: MarketCondition;
-  institutional_metrics: Record<string, unknown>;
+  institutional_metrics: Record<string, any>;
   created_at?: string;
 }
 
