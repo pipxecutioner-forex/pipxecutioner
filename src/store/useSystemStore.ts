@@ -14,6 +14,17 @@ export interface UserProfile {
   created_at: string;
 }
 
+export interface InstitutionalMetrics {
+  active_strategy?: string;
+  allocations?: {
+    equities?: number;
+    treasuries?: number;
+    commodities?: number;
+    [key: string]: number | undefined;
+  };
+  [key: string]: any;
+}
+
 export interface PortfolioSnapshot {
   id?: string;
   user_id: string;
@@ -23,7 +34,7 @@ export interface PortfolioSnapshot {
   ai_confidence: number;
   risk_score: number;
   market_bias: MarketCondition;
-  institutional_metrics: Record<string, any>;
+  institutional_metrics: InstitutionalMetrics;
   created_at?: string;
 }
 
